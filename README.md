@@ -6,7 +6,7 @@
 
 > **Portfolio project.** The data is the public Kaggle "Amazon Sale Report". The client (Priya Nair, founder of UrbanThread, a women's-wear shop) and her brief are **fictional**, written to practise a real freelance workflow.
 
-![Executive Summary](06_Final_Deliverables/screenshots/01_Executive_Summary.png)
+![Executive Summary](06_Final_Deliverables/Screenshots/01_Executive_Summary.png)
 
 ---
 
