@@ -36,7 +36,7 @@ A client-ready package: a clean dataset (128,968 order lines), a three-page dash
 
 | Products & Regions | Trends |
 |---|---|
-| ![Products and Regions](06_Final_Deliverables/screenshots/02_Products_Regions.png) | ![Trends](06_Final_Deliverables/screenshots/03_Trends.png) |
+| ![Products and Regions](06_Final_Deliverables/Screenshots/02_Products_Regions.png) | ![Trends](06_Final_Deliverables/Screenshots/03_Trends.png) |
 
 ---
 
