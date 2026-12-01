@@ -1,8 +1,8 @@
 /* ============================================================
    PROJECT  : UrbanThread E-commerce Sales Performance
-   FILE     : 01_audit.sql
+   FILE     : 02_audit.sql
    AUTHOR   : Suman Aswal
-   DATE     : 01-Sep-2026
+   DATE     : 01-Nov-2026
    DATABASE : PostgreSQL, schema raw
    PURPOSE  : Find every data quality problem BEFORE cleaning.
               This script only reads data. It changes nothing.

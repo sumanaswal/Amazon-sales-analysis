@@ -1,8 +1,8 @@
 /* ============================================================
    PROJECT  : UrbanThread E-commerce Sales Performance
-   FILE     : 03_analysis.sql
+   FILE     : 04_analysis.sql
    AUTHOR   : Suman Aswal
-   DATE     : <today>
+   DATE     : 05-Nov-2026
    DATABASE : PostgreSQL. Reads clean.sales only.
    PURPOSE  : Answer the client's five questions.
    RULES    : Net revenue = SUM(amount) where status_group = 'Completed'
@@ -1006,25 +1006,3 @@ WHERE order_date BETWEEN DATE '2022-04-04' AND DATE '2022-06-26'
 GROUP BY week_start
 ORDER BY week_start;
 ------------------------------------
-
-
-
-select
-	round(sum(amount) filter(where status_group = 'Cancelled') / 100000,2) as cancelled_loss_in_lakh,
-	round(sum(amount) filter(where status_group = 'Returned') / 100000,2) as returned_loss_in_lakh,
-	round(100.0 *count(order_id) filter (where status_group = 'Cancelled' and amount is null) 
-	/ count(order_id) filter (where status_group = 'Cancelled'),2) as blank_amounts_pct,
-	round(100.0 * count(order_id) filter (where status_group = 'Cancelled' ) 
-	/ count(order_id),2) as cancelled_order_lines_pct,
-	round(100.0 * count(order_id) filter (where status_group = 'Cancelled' and fulfilment = 'Merchant' ) 
-	/ count(order_id) filter (where fulfilment = 'Merchant'),2) as easy_ship_cancelled_orders_lines,
-	round(100.0 * count(order_id) filter (where status_group = 'Cancelled' and fulfilment = 'Amazon' ) 
-	/ count(order_id) filter (where fulfilment = 'Amazon'),2) as amazon_cancelled_orders_lines
-from clean.sales
-
-
-select * from clean.sales limit 4;
-
-
-
-

@@ -8,7 +8,8 @@
    ============================================================ */
 
 -- ---------- STAGE 1A: CREATE SCHEMAS AND RAW TABLE ----------
--- Why: keep the original data untouched in "raw"; all fixes go to "clean".
+-- Why: keep the original data untouched in "raw"; 
+-- all fixes go to "clean".
 
 CREATE SCHEMA raw;
 CREATE SCHEMA clean;
@@ -39,6 +40,25 @@ CREATE TABLE raw.amazon_sales (
     fulfilled_by     TEXT,
     unnamed_22       TEXT
 );
+
+-- ---------- STAGE 1B: IMPORT CSV DATA ----------
+-- Purpose: Load the original Amazon sales CSV into the raw table.
+--
+-- Prerequisites:
+-- 1. Database "urbanthread" must be selected.
+-- 2. Schema and raw table must already exist.
+-- 3. CSV file must contain a header row.
+-- 4. CSV columns must match the table column order.
+--
+-- Import method: PostgreSQL psql \copy command.
+--
+-- IMPORTANT:
+-- Replace the example path with the actual CSV file location.
+-- Execute this command in the psql terminal, not as SQL.
+
+
+-- \copy raw.amazon_sales FROM 'D:/UrbanThread/Amazon_Sales.csv' WITH (FORMAT CSV, HEADER TRUE, ENCODING 'UTF8');
+
 
 -- ---------- STAGE 1A: SANITY CHECK ----------
 -- Result: 128,975 rows, 24 columns, no import errors.

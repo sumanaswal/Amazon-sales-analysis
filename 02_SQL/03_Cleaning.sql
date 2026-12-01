@@ -1,8 +1,8 @@
 /* ============================================================
    PROJECT  : UrbanThread E-commerce Sales Performance
-   FILE     : 02_cleaning.sql
+   FILE     : 03_cleaning.sql
    AUTHOR   : Suman Aswal
-   DATE     : <today>
+   DATE     : 03-Nov-2026
    DATABASE : PostgreSQL. Reads schema raw, writes schema clean.
    PURPOSE  : Build clean.sales from raw.amazon_sales.
               Every rule below links to an Issue Log ID (e.g. [Issue 8]).
@@ -342,7 +342,7 @@ ORDER BY t.target, distance, u.n DESC;
 -- Why          : first version excluded the exact word DELHI, which hid the suffix
 --                variants (Delhi-92., Delhi Cantt); a spelling check was needed for
 --                typos such as DEHLI that a LIKE 'Del%' search cannot find
--- Finding      : (fill in after running)
+
 WITH words AS (
     SELECT
         t.word,
@@ -525,10 +525,6 @@ SELECT
     (SELECT COUNT(*) FROM raw.amazon_sales)
       - (SELECT COUNT(*) FROM clean.removed_rows)
       - (SELECT COUNT(*) FROM clean.sales)        AS difference;
-
-
-
-SELECT * FROM clean.sales ORDER BY row_id;
 
 
 
