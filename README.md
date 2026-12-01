@@ -6,7 +6,7 @@
 
 > **Portfolio project.** The data is the public Kaggle "Amazon Sale Report". The client (Priya Nair, founder of UrbanThread, a women's-wear shop) and her brief are **fictional**, written to practise a real freelance workflow.
 
-![Executive Summary](screenshots/01_Executive_Summary.png)
+![Executive Summary](06_Final_Deliverables/screenshots/01_Executive_Summary.png)
 
 ---
 
@@ -36,7 +36,7 @@ A client-ready package: a clean dataset (128,968 order lines), a three-page dash
 
 | Products & Regions | Trends |
 |---|---|
-| ![Products and Regions](screenshots/02_Products_Regions.png) | ![Trends](screenshots/03_Trends.png) |
+| ![Products and Regions](06_Final_Deliverables/screenshots/02_Products_Regions.png) | ![Trends](06_Final_Deliverables/screenshots/03_Trends.png) |
 
 ---
 
